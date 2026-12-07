@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "extractions/setup-just",
+    "synced_tag": "v4.0.0",
+    "synced_commit": "53165ef7e734c5c07cb06b3c8e7b647c5aa16db3",
+    "archived": false
+  }
+}
